@@ -13,8 +13,7 @@ file Claude Code actually reads. This README is the human-facing front door.
 ## Why this exists
 
 Products like Polsia sell this pattern for $20-49/month plus a cut of your
-revenue and ad spend, with no stable published pricing (it's changed inside
-the product at least four times in 2026, per public reporting). The
+revenue and ad spend. The
 underlying mechanism, an orchestrator agent delegating to specialist agents
 on a schedule, isn't proprietary. Claude Code already has the subagent and
 scheduling primitives to do it directly.
